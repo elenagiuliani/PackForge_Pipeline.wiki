@@ -11,7 +11,7 @@ export if:
 
 if conditions above are satisfied:
 
-## export unique asset
+## Export unique asset
 
 if SM_ only in group name:
 * prepare the export to "architectural" directory (export_PATH = r"...\Architectural")
@@ -20,7 +20,7 @@ if SM_ only in group name:
 fbx name: the group name ("SM_...")
 
 
-## export blueprint components
+## Export blueprint components
 
 if no SM_ in group and SM_ in at least two SM_ sub-meshes:
 * the name of the blueprint will be the name of the group cleaned by prefixes/suffixes + "BP_"
