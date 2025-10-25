@@ -5,6 +5,6 @@
 * [user documentation](url)
 
 ## Structure
-* [pipeline](url)
+* [pipeline](Pipeline Structure)
 
 
