@@ -2,7 +2,7 @@
 
 ## Tutorial
 * [install](url)
-* [user documentation](url)
+* [User documentation](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/User-documentation)
 
 ## Structure
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
