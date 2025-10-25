@@ -5,6 +5,6 @@
 * [user documentation](url)
 
 ## Structure
-* [Pipeline Structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
+* [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
 
 
