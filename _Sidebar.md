@@ -1,6 +1,6 @@
 Home
-### Documentation
-* [User](url)
-* Developer
 
-***
+## Documentation
+* [user](url)
+* [developer](url)
+
