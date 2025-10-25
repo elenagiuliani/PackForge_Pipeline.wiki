@@ -6,5 +6,5 @@
 
 ## Structure
 * [pipeline](url)
-* [folders structure](url)
+
 
