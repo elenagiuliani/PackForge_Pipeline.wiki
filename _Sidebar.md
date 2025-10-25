@@ -1,6 +1,9 @@
 [**Home**](Home)
 
-## Documentation
-* [user](url)
-* [developer](url)
+## Tutorial
+* [install](url)
+* [user documentation](url)
+
+## Structure
+* [pipeline](url)
 
