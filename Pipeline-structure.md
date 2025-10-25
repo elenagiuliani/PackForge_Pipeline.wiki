@@ -2,7 +2,7 @@
 
 <img width="481" height="152" alt="structure" src="https://github.com/user-attachments/assets/e16e630b-d307-4749-bba7-a0ade317f9ed" />
 
-### Desktop app:
+### Desktop app
 * open last version Maya scene
 * create project:
 
@@ -12,7 +12,7 @@ project creation:
 * the app an empty Maya scene and opens it
 
 
-### Maya shelf:
+### Maya shelf
 * export fbx of the selected/all objects to the Unreal Engine directory
 * button add prefix "SM_". It is the prefix that validates the assets to be exported (combined with visibility on)
 * button remove prefix "SM_"
