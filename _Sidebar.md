@@ -6,7 +6,7 @@
 
 ## Structure
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
-* [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
+* [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
 
 ## Scripts
 * [yaml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
