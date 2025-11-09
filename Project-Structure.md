@@ -1,10 +1,7 @@
-The purpose of this app is to create a pipeline for the distribution of digital products to be sold on marketplaces.
-Its creation proved necessary to reduce production times by automating repetitive tasks, thereby guaranteeing artists maximum creative freedom without interruptions or slowdowns.
-
-There are three different types of projects available for creation, environment, props, 3D scans and characters.
+There are four different types of projects available for creation, environment, props, 3D scans and characters.
 They differ in the software used, for instance, not all of them will need a Reality Scan folder for photogrammetry.
 
-At the project creation a code will be added containing unique info about the project:  the project type, the year, project number
+At the project creation a code will be assigned providing a unique id for the project:  the project type, the year, project number
 
 Project type: 
 * E for environments
