@@ -40,5 +40,5 @@ for static render assets:
 However, while the cgtrader directories are the same for types Environment and the other types, for files and UE it's a different story.
 
 ## "Files" tree directories
-For Environment the directories develop in three branches, Architectural, Props and Lamps. This to give the artist a logical division between drastically different types of assets. He/she won't have a maya file full with all the assets of one environment, but rather a more manageable scene to work on with a restricted and reasonable amount of assets. Furthermore this provide a first logical division for uv unwrapping, material sets and later add of rigs or  interactions in Unreal.
+For Environment the directories develop in three branches, Architectural, Props and Lamps. This provides the artist with a logical division between drastically different types of assets. The artist will not have a Maya file filled with all the assets of one environment, but rather a more manageable scene to work on with a limited and reasonable amount of assets. Furthermore, this provides an initial logical division for uv unwrapping, material sets and the subsequent addition of rigs or interactions in Unreal.
 
