@@ -21,23 +21,24 @@ At the project creation three folders are created, files, UE and cgtrader.
 
 *  files:
 
-      contains the files that makes the assets (Maya, Adobe 3D Painter)
+      contains the files that makes the assets (Maya, Adobe 3D Painter)`
 *  UE:
 
-      contains the assets exported from files that are imported manually into the Unreal Engine project (eg: in fbx, png)
+
+      `contains the assets exported from files that are imported manually into the Unreal Engine project (eg: in fbx, png)`
 *  cgtrader:
 
-      contains the final assets copied and pasted from the Unreal Engine project (uassets from Unreal) and from files (for static renders) 
+      `contains the final assets copied and pasted from the Unreal Engine project (uassets from Unreal) and from files (for static renders) `
       
 
 in short:
 for game engine assets:   
         
-* **Files   -->   Unreal Engine (with manual import in engine)   -->   CgTrader  (uassets)**
+* `Files   -->   Unreal Engine (with manual import in engine)   -->   CgTrader  (uassets)`
 
 for static render assets:   
       
-* **Files   -->   CgTrader  (fbx)**
+* `Files   -->   CgTrader  (fbx)`
 
 ***
 However, while the cgtrader directories are the same for types Environment and the other types, for files and UE it's a different story.
