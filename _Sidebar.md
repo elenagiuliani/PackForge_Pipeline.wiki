@@ -3,6 +3,7 @@
 ## Tutorial
 * [install](url)
 * [User documentation](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/User-documentation)
+* [Desktop app]
 
 ## Structure
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
