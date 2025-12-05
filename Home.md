@@ -5,5 +5,5 @@ The app consists of a desktop application for main operations and a Maya shelf t
 Its creation proved necessary to reduce production times by automating repetitive tasks, thereby guaranteeing artists maximum creative freedom without interruptions or slowdowns.
 
 <div align="center">
-<img width="651" height="489" alt="emptyapp" src="https://github.com/user-attachments/assets/86114dcb-3fdc-4b8f-bb96-93e80bf9bd3c" />
+<img width="651" height="489" alt="emptyapp" src="https://github.com/user-attachments/assets/ac4c4da2-2fc3-48c4-beef-7d394ce4a863" />
 </div>
