@@ -9,13 +9,13 @@
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
 * [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
 
-## Scripts
-* [yaml overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
+## Configuration files
+* [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml-overview)
 * [project.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/project.yml)
 * [data.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/data.yml)
 
 ## User interface
-* [UI overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/UIoverview)
+* [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/UIoverview)
 * [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil)
 * [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType)
 * [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles)
