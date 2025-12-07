@@ -9,7 +9,7 @@ in arType
 * it can't be modified later.
 
 ### when creating a new file scene:
-in arScene
+in arScene and arUtil
 
 * it is read for creating and opening Maya and Substance Painter file scenes
 
