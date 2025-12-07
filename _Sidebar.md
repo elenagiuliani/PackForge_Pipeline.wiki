@@ -14,5 +14,13 @@
 * [project.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/project.yml)
 * [data.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/data.yml)
 
+## User interface
+* [UI overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/UI overview)
+* [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil)
+* [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType)
+* [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles)
+* [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene)
+* [arAsset](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arAsset)
+
 ## In development
-* [23-11-2025](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/23%E2%80%9011%E2%80%902025)
+* [07-12-2025](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/23%E2%80%9011%E2%80%902025)
