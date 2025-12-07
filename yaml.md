@@ -3,7 +3,7 @@
 * project.yml - main path for the projects and projects settings
 
 ### variables that update through clicked buttons
-When the user interacts with the buttons in the "manage projects" and "crate projects" they trigger the variables change
+When the user interacts with the buttons in the "manage projects" and "crate projects" they trigger the variables change.
 variables that change in the yaml file
 * project_root
 * loaded_project
@@ -29,17 +29,17 @@ It guarantees the responsiveness of the ui.
 ### nested dictionary
 * files naming
 
-divided in department name and department extension
+divided in department name (eg: texturing) and department extension (eg: text).
 
 
-files_naming["department"]["department"]
+**files_naming["department"]["department"]**
 
 The folder for the Maya project -->  Laapartment_model_project
 
 For the .ma file                --> Laapartment_model_v001
 
 
-files_naming["department"]["extension"]
+**files_naming["department"]["extension"]**
 
 Architectural > maya > modeling
 
