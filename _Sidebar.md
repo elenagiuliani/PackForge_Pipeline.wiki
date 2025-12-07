@@ -10,7 +10,9 @@
 * [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
 
 ## Scripts
-* [yaml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
+* [yaml overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
+* [project.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/project.yml)
+* [data.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/data.yml)
 
 ## In development
 * [23-11-2025](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/23%E2%80%9011%E2%80%902025)
