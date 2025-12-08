@@ -1,5 +1,7 @@
 In arAsset.py everything comes together.
 
+**Parent class**: arFiles
+
 `self.instances = [(self.wgLoadArch, 'architectural'), (self.wgLoadProps, 'props'), (self.wgLoadLamps, 'lamps')]`
 
 self.instances is the list that guarantees uniqueness of each section of the env_categories (Architectural, Props and Lamps).
@@ -33,8 +35,6 @@ For instance, BP_Door_Master or BP_Window_Master for opening/closing doors or wi
 
 > The same applies for Props and Lamps, where for instance is needed a BP_Lamps_Master for letting the player interact with the lighting in the scene.
 
-
-**Parent class**: arFiles
 
 ***
 
