@@ -4,6 +4,8 @@ In arFiles.py is added the interaction to btnAssets and btnFiles. When checking 
 
 **Child class**: arAsset
 
+***
+
 
 ### btnAssets
 shows the empty area where in the next script will be added the assets widgets, depending on the number of exported Maya fbx assets. It gives a first glance look of the content of the pack and it is also possible to open the folder where the fbx assets are stored (folder UE/Meshes or Blueprints).
