@@ -15,7 +15,7 @@ is the area where it is possible to create and open the file scenes and open the
 ***
 
 
-## Methods
+## Functions
 ### UI
 * press_btnAssetsFiles
 
