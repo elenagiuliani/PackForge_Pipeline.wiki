@@ -3,12 +3,12 @@ arUtil.py contains the main UI header and footer. It's the foundation frame for 
 **Child class**: arUtils
 
 
-## UI methods
+## UI
 * press_btnStore
 * press_btnHelp
 * press_btnOpenProjectFolder
 * press_btnReloadApp
 
-## Features methods
+## Methods
 * press_open_scene
 * _create_maya_workspace
