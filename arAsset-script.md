@@ -36,6 +36,8 @@ For instance, BP_Door_Master or BP_Window_Master for opening/closing doors or wi
 
 **Parent class**: arFiles
 
+***
+
 
 ## Methods
 * press_btnOpenLastVersionScene
