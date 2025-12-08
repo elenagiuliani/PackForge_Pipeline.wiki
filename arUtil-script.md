@@ -2,6 +2,8 @@ arUtil.py contains the main UI header and footer. It's the foundation frame for 
 
 **Child class**: arUtils
 
+***
+
 
 ## Methods
 * press_open_scene
