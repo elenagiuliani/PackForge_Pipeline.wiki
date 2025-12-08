@@ -1,12 +1,44 @@
-The desktop app consists in the "Assets" section, which provides a clear view of the fbx assets currently in the Unreal Engine folder.
-It is meant to add clarity about the progression of the project.
+# Assets
+* clear view of the fbx assets currently in the Unreal Engine folder and ready to be manually imported in Unreal
+* open the Unreal meshes folder
+* in Details panel, amount for static and interactive meshes (Blueprints), for helping writing the Pack description on the marketplace
 
-On the right, it is possible to have a count of the unique (static) meshes and of the interactive meshes (which in Unreal will be animated, part of interactive blueprints). This provides a little help when writing the description info for the marketplace page of the product.
+<div align="center">
+<img width="651" height="489" alt="Assets" src="https://github.com/user-attachments/assets/afe6eac1-bcec-4a59-a93b-2d35befe2be9" />
+</div>
 
-<img width="1021" height="758" alt="Screenshot 2025-11-23 221013" src="https://github.com/user-attachments/assets/4bf09de7-0532-4a43-9603-d3d77bc3fea6" />
+***
+
+# Files
+* create DCC files scene
+* open DCC file scene (Maya or Substance Painter)
+* open last version of DCC file scene
+* open file scenes folder
+
+<div align="center">
+<img width="651" height="489" alt="Files" src="https://github.com/user-attachments/assets/ef7ce369-516b-4916-aaa2-8a31e15b97bd" />
+</div>
+
+***
+
+# Manage projects
+* load project
+* change root path
+* change marketplace folder name (the folder that will be zipped and sold on marketplace)
+
+<div align="center">
+<img width="651" height="489" alt="Manage" src="https://github.com/user-attachments/assets/7071e0cb-b41c-41e0-8678-316daac8c46e" />
+</div>
+
+***
+# Create project
+* create project
+<div align="center">
+<img width="651" height="489" alt="Create" src="https://github.com/user-attachments/assets/a5459a48-2142-4a2b-aa22-6b523384357c" />
+</div>
 
 
-The "Files" section is for opening the file scenes. The app detects the existing scenes and disables the departments that don't have scenes. In the screenshot is shown that only "Modeling" and "Texturing" have scenes.
-For creating a new scene, for instance, for a groom Maya scene, it is necessary to click on the plus button. A menu will pop up and ask for which department the scene is for.
 
-<img width="1014" height="753" alt="Screenshot 2025-11-23 221024" src="https://github.com/user-attachments/assets/222498f8-5101-4bc5-8705-9c36e884d55f" />
+
+
+
