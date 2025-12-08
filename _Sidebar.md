@@ -10,7 +10,7 @@
 * [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
 
 ## Configuration files
-* [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
+* [yaml overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
 * [project.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/project.yml)
 * [data.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/data.yml)
 
