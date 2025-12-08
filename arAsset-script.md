@@ -1,4 +1,4 @@
-
+In arAsset.py everything comes together.
 
 **Parent class**: arUtil
 
