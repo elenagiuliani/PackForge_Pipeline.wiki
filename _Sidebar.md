@@ -1,7 +1,7 @@
 [**Home**](Home)
 
 ## Tutorial
-* [install](url)
+* [Install](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Install)
 * [User documentation](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/User-documentation)
 * [Desktop app](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Desktop-app)
 
