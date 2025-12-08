@@ -1,21 +1,20 @@
-# Main functionalities
+<img width="2048" height="440" alt="roadmap" src="https://github.com/user-attachments/assets/4666b929-a025-40de-bacd-c8e162b6c7ef" />
 
-<img width="481" height="152" alt="structure" src="https://github.com/user-attachments/assets/e16e630b-d307-4749-bba7-a0ade317f9ed" />
+## Desktop app
+###  open
+* open Maya scene
+* open Substance Painter scene
+###  create
+* create Maya scene
+* create Substance Painter scene
+###  display
+* view a list of the assets with screenshot to add clarity about the progression of the project
 
-### Desktop app
-* open last version Maya scene
-* create project:
+## Maya shelf
+* export fbx asset
+* take asset screenshot
+* increment save scene
 
-project creation:
-* user chooses name and directory
-* the app creates the folders to set up the project
-* the app an empty Maya scene and opens it
-
-
-### Maya shelf
-* export fbx of the selected/all objects to the Unreal Engine directory
-* button add prefix "SM_". It is the prefix that validates the assets to be exported (combined with visibility on)
-* button remove prefix "SM_"
 
 
 ***
