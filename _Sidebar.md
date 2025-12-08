@@ -15,7 +15,7 @@
 * [data.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/data.yml)
 
 ## User interface
-* [ui overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/UIoverview)
+* [UI overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/ui overview)
 * [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil)
 * [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType)
 * [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles)
