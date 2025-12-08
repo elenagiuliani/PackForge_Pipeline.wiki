@@ -2,6 +2,8 @@ In arAsset.py everything comes together.
 
 **Parent class**: arFiles
 
+***
+
 `self.instances = [(self.wgLoadArch, 'architectural'), (self.wgLoadProps, 'props'), (self.wgLoadLamps, 'lamps')]`
 
 self.instances is the list that guarantees uniqueness of each section of the env_categories (Architectural, Props and Lamps).
