@@ -1,7 +1,12 @@
-arType.py contains the main UI header and footer. It's the foundation frame for the desktop app and it will be reused as parent class for future development of side apps for DCCs in PackForge.
+arType.py adds the Qtab widget "tabWidget" to the ui. It also provides methods that will be used where everything comes together in arAsset.
 
 
-## Features methods
+**Parent class**: arUtil
+
+**Child class**: arFiles
+
+
+## Methods
 ### Create project section
 * press_create_btnSetProject
 ### Manage project section
