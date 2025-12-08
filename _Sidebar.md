@@ -33,9 +33,9 @@
 * [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene-script)
 
 ## Bat files
-* [desktop_app.bat](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/desktop_app-bat)
-* [start_DCC.bat](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/start_DCC-bat)
-* [create_scene.bat](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/create_scene-bat)
+* [desktop_app](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/desktop_app-bat)
+* [start_DCC](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/start_DCC-bat)
+* [create_scene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/create_scene-bat)
 ***
 
 # Maya shelf
