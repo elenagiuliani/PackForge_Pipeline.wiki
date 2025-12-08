@@ -41,8 +41,8 @@
 # Maya shelf
 * [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/maya-shelf-overview)
 ## Scripts
-* [custom_shelf.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom-shelf-script)
-* [mayafunc.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/mayafunc-script)
+* [custom_shelf](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom-shelf-script)
+* [mayafunc](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/mayafunc-script)
 
 ***
 
