@@ -2,7 +2,9 @@
 <img width="444" height="316" alt="arScene" src="https://github.com/user-attachments/assets/0e5fb8e5-d568-4fd3-aaab-fa9a568c3db3" />
 </div>
 
-arUtil/arScene
+
+**Parent class**: arUtil
+
 
 arScene opens when the btnCreateProject of arFiles is clicked. From the combo box it is possible to select the department (type of project) and the button below ("Create") triggers the function press_open_scene() from arUtil.
 
