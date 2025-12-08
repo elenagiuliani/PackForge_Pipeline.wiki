@@ -8,7 +8,7 @@ arType.py adds the Qtab widget "tabWidget" to the ui. It also provides methods t
 ***
 
 
-## Methods
+## Functions
 ### Create project section
 * press_create_btnSetProject
 ### Manage project section
