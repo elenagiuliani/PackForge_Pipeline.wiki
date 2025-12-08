@@ -1,11 +1,18 @@
 In arFiles.py is added the interaction to btnAssets and btnFiles. When checking one of the two the ui changes, hiding and showing the buttons, Qlist, Qstacked bar etc.
 
+**Parent class**: arType
+
+**Child class**: arAsset
+
+
 ### btnAssets
 shows the empty area where in the next script will be added the assets widgets, depending on the number of exported Maya fbx assets. It gives a first glance look of the content of the pack and it is also possible to open the folder where the fbx assets are stored (folder UE/Meshes or Blueprints).
 
 
 ### btnFiles
 is the area where it is possible to create and open the file scenes and open the respective folder where the file scenes are stored, in case of need.
+
+***
 
 
 ## Methods
