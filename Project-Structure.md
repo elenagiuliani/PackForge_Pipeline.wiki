@@ -21,7 +21,7 @@ At the project creation three folders are created, files, UE and cgtrader.
 
 *  files:
 
-      contains the files that makes the assets (Maya, Adobe 3D Painter)`
+      contains the files that makes the assets (Maya, Adobe 3D Painter)
 *  UE:
 
 
