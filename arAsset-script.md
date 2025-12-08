@@ -39,7 +39,7 @@ For instance, BP_Door_Master or BP_Window_Master for opening/closing doors or wi
 ***
 
 
-## Methods
+## Functions
 * press_btnOpenLastVersionScene
 * press_btnAddScene
 
