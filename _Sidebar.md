@@ -36,6 +36,7 @@
 * [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/maya-shelf-overview)
 ## Scripts
 * [custom_shelf.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom-shelf-script)
+* [mayafunc.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/mayafunc-script)
 
 ## In development
 * [07-12-2025](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/23%E2%80%9011%E2%80%902025)
