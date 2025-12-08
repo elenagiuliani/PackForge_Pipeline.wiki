@@ -2,6 +2,9 @@
 <img width="665" height="480" alt="arUtil" src="https://github.com/user-attachments/assets/1c7ce185-2a34-4756-89cf-6254405fc3d1" />
 </div>
 
+**Child class**: arType
+
+***
 
 arUtil provides the header, footer and buttons that trigger the main two important areas of managing project creation.
 
