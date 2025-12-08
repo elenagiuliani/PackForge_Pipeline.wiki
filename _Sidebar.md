@@ -26,6 +26,7 @@
 * [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene)
 
 ## Scripts
+* [appfunc](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/appfunc-script)
 * [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil-script)
 * [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType-script)
 * [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles-script)
