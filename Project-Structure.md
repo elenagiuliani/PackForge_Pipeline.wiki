@@ -25,8 +25,8 @@ At the project creation three folders are created, files, UE and cgtrader.
 *  UE:
 
 
-      `contains the assets exported from files that are imported manually into the Unreal Engine project (eg: in fbx, png)`
+      contains the assets exported from files that are imported manually into the Unreal Engine project (eg: in fbx, png)
 *  marketplace:
 
-      `contains the final assets copied and pasted from the Unreal Engine project (uassets from Unreal) and from files (for static renders) `
+      contains the final assets copied and pasted from the Unreal Engine project (uassets from Unreal) and from files (for static renders)
       
