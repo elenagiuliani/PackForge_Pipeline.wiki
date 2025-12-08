@@ -1,0 +1,6 @@
+<img width="474" height="316" alt="arScene" src="https://github.com/user-attachments/assets/0e5fb8e5-d568-4fd3-aaab-fa9a568c3db3" />
+
+arUtil/arScene
+
+arScene is meant to be a pop up look alike. Its parent class is arUtil, so that it inherits the stylesheet and the function press_open_scene() which both creates the DCC scene, Maya project folder and workspace.mel, and opens the DCC existing scene.
+
