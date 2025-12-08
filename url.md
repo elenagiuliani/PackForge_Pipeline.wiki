@@ -5,5 +5,5 @@
 
 
 <div align="center">
-<img width="316" height="256" alt="app_folders" src="https://github.com/user-attachments/assets/2bcbe7e9-a3c5-4d5d-b11b-1c385f467eb7" />
+<img width="286" height="226" alt="app_folders" src="https://github.com/user-attachments/assets/2bcbe7e9-a3c5-4d5d-b11b-1c385f467eb7" />
 </div>
