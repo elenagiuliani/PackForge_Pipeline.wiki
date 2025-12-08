@@ -32,6 +32,8 @@
 * [arAsset](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arAsset-script)
 * [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene-script)
 
+## Bat files
+* [start_DCC.bat](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/start_DCC-bat)
 ***
 
 # Maya shelf
@@ -40,8 +42,6 @@
 * [custom_shelf.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom-shelf-script)
 * [mayafunc.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/mayafunc-script)
 
-## Bat files
-* [start_DCC.bat](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/start_DCC-bat)
 ***
 
 ## In development
