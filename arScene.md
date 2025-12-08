@@ -5,6 +5,8 @@
 
 **Parent class**: arUtil
 
+***
+
 
 arScene opens when the btnCreateProject of arFiles is clicked. From the combo box it is possible to select the department (type of project) and the button below ("Create") triggers the function press_open_scene() from arUtil.
 
