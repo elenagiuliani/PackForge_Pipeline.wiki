@@ -9,6 +9,7 @@
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
 * [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
 
+# Desktop app
 ## Configuration files
 * [yaml overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/yaml)
 * [project.yml](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/project.yml)
@@ -29,9 +30,10 @@
 * [arAsset](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arAsset-script)
 * [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene-script)
 
-## Maya shelf
+# Maya shelf
 * [Overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/maya-shelf-overview)
-* [custom_shelf.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom shelf-script)
+## Scripts
+* [custom_shelf.py](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/custom-shelf-script)
 
 ## In development
 * [07-12-2025](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/23%E2%80%9011%E2%80%902025)
