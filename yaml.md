@@ -1,5 +1,5 @@
 
-<img width="1621" height="445" alt="yaml_in_pipeline" src="https://github.com/user-attachments/assets/2e1cc9b0-aa96-4627-b20b-93b9f08b044c" />
+<img width="1621" height="425" alt="yaml_in_pipeline" src="https://github.com/user-attachments/assets/2e1cc9b0-aa96-4627-b20b-93b9f08b044c" />
 
 Above: this is how the yaml is used and the app stores the data inserted by the user, keeping the app updated
 
