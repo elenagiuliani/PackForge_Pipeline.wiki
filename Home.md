@@ -8,6 +8,7 @@ Its creation proved necessary to reduce production time by automating repetitive
 <img width="551" height="389" alt="emptyapp" src="https://github.com/user-attachments/assets/ac4c4da2-2fc3-48c4-beef-7d394ce4a863" />
 
 Above the desktop app at first start
+
 Below the pipeline process
 </div>
 
