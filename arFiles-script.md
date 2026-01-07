@@ -14,12 +14,15 @@ shows the empty area where in the next script will be added the assets widgets, 
 ### btnFiles
 is the area where it is possible to create and open the file scenes and open the respective folder where the file scenes are stored, in case of need.
 
-***
 
 
 ## Functions
-### UI
+### Signals
 * press_btnAssetsFiles
+
+### UI
+* set_ui_when_ue_meshes
+* _blueprints_type
 
 
 https://github.com/user-attachments/assets/9a426841-a874-4d7a-8359-0d99880434b3
