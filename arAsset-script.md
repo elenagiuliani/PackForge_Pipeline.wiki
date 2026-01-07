@@ -42,14 +42,15 @@ For instance, BP_Door_Master or BP_Window_Master for opening/closing doors or wi
 
 
 ## Functions
+### Signals
 * press_btnOpenLastVersionScene
 * press_btnAddScene
+* press_btnOpenFilesFolder
 
 ### UI
 * display_scenes
 * display_blueprints
 * display_assets
 * set_icon_btnSoftwareFirstOpen
-* press_btnOpenFilesFolder
 * set_state_listDepartments
 * change_stkFiles_page_at_press_item_listDepartments
