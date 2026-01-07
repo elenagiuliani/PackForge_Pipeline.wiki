@@ -6,8 +6,12 @@ It calls the press_open_scene function from the parent class arUtil.
 
 **Parent class**: arUtil
 
-***
+
 
 ## Functions
+### Signals
 * press_btnCreateScene
+
+### UI
+* display_items
 
