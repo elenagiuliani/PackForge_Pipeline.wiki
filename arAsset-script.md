@@ -38,19 +38,25 @@ For instance, BP_Door_Master or BP_Window_Master for opening/closing doors or wi
 > The same applies for Props and Lamps, where for instance is needed a BP_Lamps_Master for letting the player interact with the lighting in the scene.
 
 
-***
+
 
 
 ## Functions
 ### Signals
 * press_btnOpenLastVersionScene
-* press_btnAddScene
 * press_btnOpenFilesFolder
+* press_btnAddScene
+
 
 ### UI
 * display_scenes
 * display_blueprints
+* _press_Blueprint
 * display_assets
+* display_screenshot
 * set_icon_btnSoftwareFirstOpen
 * set_state_listDepartments
+* set_ui_when_project_created
+* check_if_scene_files
 * change_stkFiles_page_at_press_item_listDepartments
+
