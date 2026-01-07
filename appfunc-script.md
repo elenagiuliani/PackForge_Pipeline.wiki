@@ -6,11 +6,15 @@ It reads project.yml and gets all the data regarding the current loaded project 
 
 
 ## Functions
-* find_project_path_and_type
-* version
+* normalize_path
 * all_directories
+
 * marketplace_directories
+* _version
+
 * get_directory
 * get_scenes
-* assets_data
+* ue_meshes_data
+
+* press_open_scene
 
