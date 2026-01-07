@@ -6,7 +6,7 @@ Its creation proved necessary to reduce production time by automating repetitive
 It is also useful for maintaining consistency in folder directories  when producing multiple 3D digital resource packages for sale.
 
 <div align="center">
-<img width="625" height="584" alt="no_project_root" src="https://github.com/user-attachments/assets/d5f5eec9-2f69-4007-a853-a80bccf42332" />
+<img width="615" height="574" alt="no_project_root" src="https://github.com/user-attachments/assets/d5f5eec9-2f69-4007-a853-a80bccf42332" />
 
 
 Above the desktop app at first start
