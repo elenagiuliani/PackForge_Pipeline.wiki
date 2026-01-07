@@ -1,5 +1,5 @@
 <div align="center">
-<img width="590" height="121" alt="arAsset" src="https://github.com/user-attachments/assets/99f65b55-ced6-4d47-abb9-84ba148d69ab" />
+<img width="562" height="118" alt="arAsset_ui" src="https://github.com/user-attachments/assets/e9226e0a-4251-4e15-b606-da6dbd255a20" />
 </div>
 
 **Parent class**: arFiles
