@@ -3,9 +3,9 @@
 </div>
 
 
-**Parent class**: arType
+`Parent class: arType`
 
-**Child class**: arAsset
+`Child class: arAsset`
 
 
 
