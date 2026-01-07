@@ -20,4 +20,5 @@ It reads project.yml and gets all the data regarding the current loaded project 
 * ue_meshes_data
 
 * press_open_scene
+* _create_maya_workspace
 
