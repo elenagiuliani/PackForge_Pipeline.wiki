@@ -4,7 +4,7 @@
 * in Details panel, amount for static and interactive meshes (Blueprints), for helping writing the Pack description on the marketplace
 
 <div align="center">
-<img width="651" height="489" alt="Assets" src="https://github.com/user-attachments/assets/afe6eac1-bcec-4a59-a93b-2d35befe2be9" />
+<img width="625" height="584" alt="app_main" src="https://github.com/user-attachments/assets/f80e54e7-c441-47f8-8e95-93e28ea67f88" />
 </div>
 
 ***
