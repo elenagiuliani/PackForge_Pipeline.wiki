@@ -2,9 +2,9 @@
 <img width="562" height="118" alt="arAsset_ui" src="https://github.com/user-attachments/assets/e9226e0a-4251-4e15-b606-da6dbd255a20" />
 </div>
 
-**Parent class**: arFiles
+`Parent class: arFiles`
 
-***
+
 
 arAsset is the widget used to populate the layouts in arFiles with the files and assets or blueprints.
 
