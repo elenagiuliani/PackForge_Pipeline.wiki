@@ -7,7 +7,7 @@
 
 **Child class**: arAsset
 
-***
+
 
 arFiles is the core part of the app.
 
