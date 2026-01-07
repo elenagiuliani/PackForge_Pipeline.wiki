@@ -3,11 +3,15 @@
 * export selected asset to Unreal Engine folder
 * take asset screenshot
 
+***
+
 * add 'SM' prefix
 * remove 'SM' prefix
 
 * add 'BP' prefix
 * remove 'BP' prefix
+
+***
 
 * Fix names (rename the children like the selected parent)
 
