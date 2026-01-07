@@ -2,15 +2,14 @@ arUtil.py contains the main UI header and footer. It's the foundation frame for 
 
 **Child class**: arUtils
 
-***
-
 
 ## Functions
 
-### UI
+### Signals
 * press_btnStore
 * press_btnHelp
 * press_btnOpenProjectFolder
-* _border_button
 * press_btnReloadApp
 
+## UI
+* _border_button
