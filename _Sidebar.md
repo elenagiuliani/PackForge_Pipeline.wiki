@@ -19,11 +19,11 @@
 
 ## User interface
 * [UI overview](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/ui-overview)
-* [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil)
-* [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType)
-* [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles)
-* [arAsset](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arAsset)
-* [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene)
+* [arUtil](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arUtil-ui)
+* [arType](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arType-ui)
+* [arFiles](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arFiles-ui)
+* [arAsset](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arAsset-ui)
+* [arScene](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/arScene-ui)
 
 ## Scripts
 * [appfunc](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/appfunc-script)
