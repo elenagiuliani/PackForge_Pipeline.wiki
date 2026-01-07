@@ -1,6 +1,5 @@
 <div align="center">
 <img width="660" height="572" alt="arType_ui" src="https://github.com/user-attachments/assets/3d3a5172-34e4-43d9-91de-03f51f83bc95" />
-
 </div>
 
 **Parent class**: arUtil
