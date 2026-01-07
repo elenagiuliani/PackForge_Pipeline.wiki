@@ -1,12 +1,12 @@
 <div align="center">
-<img width="625" height="433" alt="arType" src="https://github.com/user-attachments/assets/0cfa7a75-b77c-4e05-a2f9-49b6f59fe64e" />
+<img width="660" height="572" alt="arType_ui" src="https://github.com/user-attachments/assets/3d3a5172-34e4-43d9-91de-03f51f83bc95" />
+
 </div>
 
 **Parent class**: arUtil
 
 **Child class**: arType
 
-***
 
 arType provides the buttons, tabs, edit lines for the three app areas:
 * Main
