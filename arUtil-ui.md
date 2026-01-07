@@ -3,7 +3,7 @@
 </div>
 
 
-**Child class**: arType
+`Child class: arType`
 
 arUtil provides the header, footer and buttons that trigger the main two important areas of managing project creation.
 
