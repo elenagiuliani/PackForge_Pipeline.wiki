@@ -1,5 +1,5 @@
 
-<img width="2048" height="440" alt="roadmap" src="https://github.com/user-attachments/assets/1bccc1b7-85e8-485b-b524-733a8bb14685" />
+<img width="2048" height="340" alt="roadmap" src="https://github.com/user-attachments/assets/1bccc1b7-85e8-485b-b524-733a8bb14685" />
 
 
 ## Desktop app
