@@ -30,4 +30,4 @@ At the project creation three folders are created, files, UE and cgtrader.
 
       contains the final assets copied and pasted from the Unreal Engine project (uassets from Unreal) and from files (for static renders)
       
-<img width="961" height="862" alt="folder structure" src="https://github.com/user-attachments/assets/94427b54-eb15-43dd-9e0f-a024be23afb3" />
+<img width="961" height="855" alt="folder structure" src="https://github.com/user-attachments/assets/94427b54-eb15-43dd-9e0f-a024be23afb3" />
