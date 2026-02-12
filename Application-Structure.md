@@ -14,7 +14,8 @@ stylesheet.py defines the UI appearance.
 
 **desktop_app.bat** launches the desktop application.
 
-<img width="840" height="1200" alt="app_structure" src="https://github.com/user-attachments/assets/4aea7a5d-576f-4f4f-8deb-763067270604" />
+<img width="840" height="1200" alt="app_structure" src="https://github.com/user-attachments/assets/a21f82c5-4673-44a0-aa28-4bd38f4091fc" />
+
 
 
 
