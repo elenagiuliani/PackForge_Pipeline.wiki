@@ -22,7 +22,7 @@
 ***
 
 # Workflow for a single asset
-<img width="1920" height="514" alt="roadmap_visual2_1" src="https://github.com/user-attachments/assets/97131389-6353-424e-8d4d-fcdc0650eeda" />
+<img width="1920" height="414" alt="roadmap_visual2_1" src="https://github.com/user-attachments/assets/97131389-6353-424e-8d4d-fcdc0650eeda" />
 
 
 
