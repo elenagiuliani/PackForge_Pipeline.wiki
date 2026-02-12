@@ -8,6 +8,7 @@
 ## Structure
 * [Pipeline structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Pipeline-Structure)
 * [Project structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Project-Structure)
+* [Application structure](https://github.com/elenagiuliani/Elena_PythonAdvanced/wiki/Application-Structure)
 
 ***
 
